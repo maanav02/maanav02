@@ -80,15 +80,6 @@ I believe in learning by building and improving through experience.
 
 ---
 
-
-  <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=default&hide_border=true"
-    height="165"
-  />
-</p>
-
----
-
 ## Let's Connect
 
 I'm always open to connecting with developers, students, and like-minded individuals who enjoy learning and building technology.
