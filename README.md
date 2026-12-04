@@ -80,33 +80,7 @@ I believe in learning by building and improving through experience.
 
 ---
 
-## Featured Projects
 
-### 01. Online Examination System
-
-A project focused on creating a digital examination platform.
-
-- Online examination management.
-- Student-friendly interface.
-- Python and MySQL.
-
-### 02. Personal Generative AI Portfolio
-
-A project exploring how Generative AI can help create personalized professional portfolios.
-
-- AI-assisted content generation.
-- Portfolio creation.
-- Practical applications of Generative AI.
-
----
-
-## GitHub Statistics
-
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=default&hide_border=true&rank_icon=github"
-    height="165"
-  />
   <img
     src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=default&hide_border=true"
     height="165"
