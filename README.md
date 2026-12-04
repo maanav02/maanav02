@@ -99,10 +99,7 @@ I'm always open to connecting with developers, students, and like-minded individ
 </p>
 
 <p align="center">
-  <i>"Learning. Building. Securing. Growing."</i>
+  <b>"Learning. Building. Securing. Growing."</b>
 </p>
 
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
