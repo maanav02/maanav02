@@ -137,7 +137,7 @@ I'm always open to connecting with developers, students, and like-minded individ
     Email
   </a>
   &nbsp; • &nbsp;
-  <a href="https://github.com/YOUR_GITHUB_USERNAME">
+  <a href="https://github.com/maanav02">
     GitHub
   </a>
 </p>
